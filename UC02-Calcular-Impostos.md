@@ -1,5 +1,7 @@
 # Casos de uso
 
+![Caso de Uso - Gerenciar Impostos](https://github.com/OzeasRibeiro/MeuEmpregado/blob/master/MeuEmpregado/doc/Diagrama%20de%20caso%20de%20uso.png)
+
 ## Especificação de Caso de Uso
 ### 1. Ator
 
