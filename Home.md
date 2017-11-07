@@ -9,3 +9,5 @@ Caso de Uso - Gerenciar Impostos
 UC01 - Gerenciar impostos
 
 UC02 - Calcular Impostos
+
+## 2. Protótipos de Telas
