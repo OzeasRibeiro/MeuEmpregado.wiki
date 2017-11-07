@@ -1,5 +1,5 @@
 
-# UC01 - Gerenciar impostos
+# Casos de Uso
 
 ![Caso de Uso - Gerenciar Impostos](https://github.com/OzeasRibeiro/MeuEmpregado/blob/master/MeuEmpregado/doc/Diagrama%20de%20caso%20de%20uso.png)
 
