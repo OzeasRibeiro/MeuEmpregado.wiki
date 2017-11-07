@@ -1,6 +1,8 @@
 
 # UC01 - Gerenciar impostos
 
+![Caso de Uso - Gerenciar Impostos](https://github.com/OzeasRibeiro/MeuEmpregado/blob/master/MeuEmpregado/doc/Diagrama%20de%20caso%20de%20uso.png)
+
 ## 2. Especificação de Caso de Uso
 ### 2.1. Atores
 
