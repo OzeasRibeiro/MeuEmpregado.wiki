@@ -12,3 +12,4 @@ UC01 - Gerenciar impostos
 UC02 - Calcular Impostos
 
 ## 2. Protótipos de Telas
+(https://github.com/OzeasRibeiro/MeuEmpregado/blob/master/MeuEmpregado/doc/Tela%20de%20impostos.png)
