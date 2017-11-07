@@ -6,3 +6,4 @@ Caso de Uso - Gerenciar Impostos
 
 ## 1.2 Descrição dos casos de uso
 
+UC01 - Gerenciar impostos
