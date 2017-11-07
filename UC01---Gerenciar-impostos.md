@@ -12,8 +12,7 @@ O usuário deve estar logado.
 
     1.O usuário seleciona Gerenciar Impostos.
     2.O sistema exibe a tela de gestão de impostos.
-    3.O sistema exibe uma tabela com os impostos para cada serviço 
-        realizado pelo empregado.
+    3.O sistema exibe uma tabela com os impostos para cada serviço realizado pelo empregado.
     4.Fim de caso de uso.
 
 ### 2.1. Validações e Restrições
