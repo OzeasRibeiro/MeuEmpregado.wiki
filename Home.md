@@ -13,5 +13,9 @@ UC02 - Calcular Impostos
 
 ## 2. Protótipos de Telas
 ![Prototipo de tela](https://github.com/OzeasRibeiro/MeuEmpregado/blob/master/MeuEmpregado/doc/Tela%20de%20impostos.png)
+
 ## 3. Diagrama de Classes
 ![Diagrama de classe](https://github.com/OzeasRibeiro/MeuEmpregado/blob/master/MeuEmpregado/doc/Diagrama%20de%20classes.png)
+
+## 4. Diagrama de entidades e relacionamentos
+![Diagrama de entidades e relacionamentos](https://github.com/OzeasRibeiro/MeuEmpregado/blob/master/MeuEmpregado/doc/Diagrama%20de%20entidade%20relacional.png)
